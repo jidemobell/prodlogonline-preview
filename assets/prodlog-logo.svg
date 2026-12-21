@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" style="color: #2D2B86;">
+  <!-- Top Book / Layer -->
+  <g>
+    <!-- Top solid cover -->
+    <path d="M56 16L96 34L64 50L24 32L56 16Z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Left spine -->
+    <path d="M24 32L64 50V64L24 46V32Z" fill="#FFFFFF" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Right pages -->
+    <path d="M64 50L96 34V48L64 64V50Z" fill="#FFFFFF" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Spine detail ticks -->
+    <line x1="46" y1="45" x2="46" y2="51" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <line x1="51" y1="47.2" x2="51" y2="53.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <line x1="56" y1="49.5" x2="56" y2="55.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Middle Book / Layer -->
+  <g>
+    <!-- Top solid cover ledge -->
+    <path d="M24 46L64 64L96 48L102 51L64 70L18 49L24 46Z" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Left spine -->
+    <path d="M18 49L64 70V84L18 63V49Z" fill="#FFFFFF" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Right pages -->
+    <path d="M64 70L102 51V65L64 84V70Z" fill="#FFFFFF" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Spine detail ticks -->
+    <line x1="46" y1="65" x2="46" y2="71" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <line x1="51" y1="67.2" x2="51" y2="73.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <line x1="56" y1="69.5" x2="56" y2="75.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottom Book / Layer -->
+  <g>
+    <!-- Top solid cover ledge -->
+    <path d="M18 63L64 84L102 65L106 67L64 88L14 65L18 63Z" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Left spine -->
+    <path d="M14 65L64 88V102L14 79V65Z" fill="#FFFFFF" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Right pages -->
+    <path d="M64 88L106 67V81L64 102V88Z" fill="#FFFFFF" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Spine detail ticks -->
+    <line x1="46" y1="83" x2="46" y2="89" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <line x1="51" y1="85.2" x2="51" y2="91.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <line x1="56" y1="87.5" x2="56" y2="93.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
